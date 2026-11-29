@@ -3969,8 +3969,10 @@
   "category": "community",
   "area": "mcalester",
   "time": "7 PM",
-  "address": "421 E Cherokee, McAlester, OK 74501",
-  "description": "Easy-to-learn hip hop moves to iconic hip hop music. Work off the Thanksgiving turkey."
+  "address": "421 E Cherokee Ave, McAlester, OK 74501",
+  "description": "Easy-to-learn hip hop moves to iconic hip hop music. Work off the Thanksgiving turkey.",
+  "venue": "Pam's Academy of Dance",
+  "source": "https://www.facebook.com/events/952296444365028/"
  },
  {
   "id": "e144",
@@ -4323,9 +4325,9 @@
   "title": "Winter Wonderland Kick Off",
   "category": "festivals",
   "area": "idabel-broken-bow",
-  "time": "See host for time",
+  "time": "3:00 PM",
   "venue": "Broken Bow City Park",
-  "address": "Broken Bow City Park, Broken Bow, OK",
+  "address": "1211 James Butler Dr, Broken Bow, OK 74728",
   "description": "Broken Bow's Winter Wonderland season kicks off in City Park.",
   "organizer": "Broken Bow Area Chamber of Commerce"
  },
@@ -6132,5 +6134,86 @@
   "free": true,
   "kids": true,
   "indoor": true
+ },
+ {
+  "id": "e636",
+  "date": "2026-12-12",
+  "title": "Dire Dogs - Live!",
+  "category": "music",
+  "area": "mcalester",
+  "time": "6:00 PM",
+  "venue": "BierKraft",
+  "address": "925 E Washington Ave, McAlester, OK 74501",
+  "description": "The Dire Dogs take over the BierKraft taproom with their regular setlist mixed with classic Christmas carols. No cover.",
+  "source": "https://www.facebook.com/events/1132540866421285/",
+  "free": true
+ },
+ {
+  "id": "e637",
+  "date": "2026-12-04",
+  "title": "City of Lights Christmas Parade",
+  "category": "festivals",
+  "area": "idabel-broken-bow",
+  "time": "7:00 PM",
+  "venue": "Choctaw Village Shopping Center",
+  "address": "812 E Lincoln Rd, Idabel, OK 74745",
+  "description": "Idabel's 34th Annual City of Lights Christmas Parade. This year's theme is Songs of the Season, with lighted floats bringing favorite Christmas songs to life.",
+  "source": "https://www.facebook.com/events/1459778806220525/",
+  "free": true,
+  "xmas": "parade"
+ },
+ {
+  "id": "e638",
+  "date": "2026-12-17",
+  "title": "USDA Food Distribution at All Saints",
+  "category": "community",
+  "area": "mcalester",
+  "time": "5:00 - 7:00 PM",
+  "venue": "All Saints Episcopal Church",
+  "address": "325 E Washington Ave, McAlester, OK 74501",
+  "description": "All Saints hands out USDA food boxes on the third Thursday of every month. Drive-through: enter at Adams St, bring your ID and stay in your car, and volunteers will load you up.",
+  "source": "https://www.facebook.com/events/1640304490395566/",
+  "organizer": "All Saints Episcopal Church",
+  "free": true
+ },
+ {
+  "id": "e639",
+  "date": "2026-12-14",
+  "title": "Reason For the Season",
+  "category": "community",
+  "area": "idabel-broken-bow",
+  "time": "6:30 PM",
+  "venue": "Broken Bow City Park",
+  "address": "1211 James Butler Dr, Broken Bow, OK 74728",
+  "description": "A live nativity with live animals and an outdoor Christmas music service from local churches, held alongside Winter Wonderland at Broken Bow City Park.",
+  "source": "https://www.facebook.com/events/968695622717888/",
+  "free": true,
+  "xmas": "more"
+ },
+ {
+  "id": "e640",
+  "date": "2026-12-24",
+  "title": "Christmas Eve Service",
+  "category": "community",
+  "area": "mcalester",
+  "time": "6:00 PM",
+  "venue": "All Saints Episcopal Church",
+  "address": "325 E Washington Ave, McAlester, OK 74501",
+  "description": "All are welcome to join this celebration of the coming of the Christ child.",
+  "source": "https://www.facebook.com/events/1014839474242675/",
+  "free": true,
+  "xmas": "more"
+ },
+ {
+  "id": "e641",
+  "date": "2026-12-07",
+  "title": "Adult Pom Fitness",
+  "category": "community",
+  "area": "mcalester",
+  "time": "7:00 PM",
+  "venue": "Pam's Academy of Dance",
+  "address": "421 E Cherokee Ave, McAlester, OK 74501",
+  "description": "High-energy, beginner-friendly pom fitness class. Live out your Dallas Cowboys Cheerleader dreams and move and feel great after.",
+  "source": "https://www.facebook.com/events/1600823001345321/"
  }
 ]

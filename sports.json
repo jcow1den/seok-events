@@ -97,10 +97,15 @@
   ]
  },
  "football": {
-  "intro": "Broken Bow is in the Class 4A semifinals after a 51-49 quarterfinal win at Weatherford. The semifinal against Fort Gibson is Friday, Nov 27 at 7 PM at East Central University in Ada. McAlester season is in the books.",
-  "note": "McAlester finished 4-6 overall and 3-4 in district play. Scores are from The Oklahoman and MaxPreps, updated Nov 22.",
-  "path": "Playoff path: semifinals Nov 27, Class 4A championship Dec 5 at noon at Chad Richison Stadium, University of Central Oklahoma.",
+  "intro": "Broken Bow beat Fort Gibson 46-15 in the Class 4A semifinal Friday, Nov 27 in Ada. The Savages (12-1) play Sallisaw for the Class 4A championship Saturday, Dec 5 at noon at Chad Richison Stadium in Edmond. McAlester season is in the books.",
+  "note": "McAlester finished 4-6 overall and 3-4 in district play. Scores are from The Oklahoman and MaxPreps, updated Nov 29.",
+  "path": "Playoff path: semifinal win Nov 27, Class 4A championship Dec 5 at noon at Chad Richison Stadium, University of Central Oklahoma.",
   "scores": [
+   {
+    "date": "2026-11-27",
+    "note": "Nov 27 · Class 4A semifinal · at East Central University, Ada",
+    "title": "Broken Bow 46, Fort Gibson 15"
+   },
    {
     "date": "2026-11-20",
     "note": "Nov 20 · Class 4A quarterfinal · at Weatherford",
@@ -145,19 +150,18 @@
   "title": "Football: Playoffs & Scores",
   "upcoming": [
    {
-    "address": "1100 E 14th St, Ada, OK 74820",
-    "date": "2026-11-27",
+    "address": "100 N University Dr, Edmond, OK 73034",
+    "date": "2026-12-05",
     "link": "https://www.maxpreps.com/ok/broken-bow/broken-bow-savages/football/schedule/",
     "linkLabel": "Broken Bow schedule on MaxPreps",
-    "note": "Class 4A semifinal at East Central University in Ada.",
+    "note": "Class 4A championship. Rematch of Sallisaw's 36-35 regular-season win over Broken Bow on Sept 25.",
     "tags": [
-     "Playoff game",
-     "Class 4A",
-     "Semifinal"
+     "Championship game",
+     "Class 4A"
     ],
-    "time": "7:00 PM",
-    "title": "Broken Bow (11-1) vs Fort Gibson (11-1)",
-    "venue": "Koi Ishto Stadium, East Central University"
+    "time": "12:00 PM",
+    "title": "Broken Bow (12-1) vs Sallisaw (13-0)",
+    "venue": "Chad Richison Stadium, University of Central Oklahoma"
    }
   ]
  },
