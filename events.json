@@ -4253,6 +4253,20 @@
   "source": "https://therailwaydistrict.com/events/brushes-and-brews-holiday-welcome-mats/"
  },
  {
+  "id": "e637",
+  "date": "2026-12-04",
+  "title": "City of Lights Christmas Parade",
+  "category": "festivals",
+  "area": "idabel-broken-bow",
+  "time": "7:00 PM",
+  "venue": "Choctaw Village Shopping Center",
+  "address": "812 E Lincoln Rd, Idabel, OK 74745",
+  "description": "Idabel's 34th Annual City of Lights Christmas Parade. This year's theme is Songs of the Season, with lighted floats bringing favorite Christmas songs to life.",
+  "source": "https://www.facebook.com/events/1459778806220525/",
+  "free": true,
+  "xmas": "parade"
+ },
+ {
   "id": "e132",
   "date": "2026-12-05",
   "title": "Darius Rucker",
@@ -4325,11 +4339,13 @@
   "title": "Winter Wonderland Kick Off",
   "category": "festivals",
   "area": "idabel-broken-bow",
-  "time": "3:00 PM",
+  "time": "3:00 PM – 8:00 PM",
   "venue": "Broken Bow City Park",
   "address": "1211 James Butler Dr, Broken Bow, OK 74728",
-  "description": "Broken Bow's Winter Wonderland season kicks off in City Park.",
-  "organizer": "Broken Bow Area Chamber of Commerce"
+  "description": "Broken Bow's Winter Wonderland season kicks off in City Park with local vendors and the lighting of the holiday displays. The lights run every evening after dark through December 27.",
+  "organizer": "Broken Bow Area Chamber of Commerce",
+  "source": "https://www.facebook.com/events/1679218613590762/",
+  "free": true
  },
  {
   "id": "e284",
@@ -4590,6 +4606,19 @@
   "source": "https://www.facebook.com/events/1788586609097819/"
  },
  {
+  "id": "e643",
+  "date": "2026-12-05",
+  "title": "Rustic Christmas Market",
+  "category": "markets",
+  "area": "hugo-antlers",
+  "time": "8:00 AM – 3:00 PM",
+  "venue": "Hugo Rodeo Arena",
+  "address": "415 E Rena St, Hugo, OK 74743",
+  "description": "More than 50 vendors with handmade items, crafts, and new and vintage goods. A little bit of everything for holiday shopping.",
+  "source": "https://www.facebook.com/events/1348048710680050/",
+  "xmas": "market"
+ },
+ {
   "id": "e557",
   "date": "2026-12-06",
   "title": "MPS Holiday Program, Hughes Middle School & MHS Choir",
@@ -4684,6 +4713,18 @@
   "kids": true,
   "xmas": "more",
   "source": "https://www.facebook.com/events/1533372438604256/"
+ },
+ {
+  "id": "e641",
+  "date": "2026-12-07",
+  "title": "Adult Pom Fitness",
+  "category": "community",
+  "area": "mcalester",
+  "time": "7:00 PM",
+  "venue": "Pam's Academy of Dance",
+  "address": "421 E Cherokee Ave, McAlester, OK 74501",
+  "description": "High-energy, beginner-friendly pom fitness class. Live out your Dallas Cowboys Cheerleader dreams and move and feel great after.",
+  "source": "https://www.facebook.com/events/1600823001345321/"
  },
  {
   "id": "e560",
@@ -5250,6 +5291,19 @@
   "source": "https://www.bandsintown.com/a/1116636-bo-phillips-band"
  },
  {
+  "id": "e636",
+  "date": "2026-12-12",
+  "title": "Dire Dogs - Live!",
+  "category": "music",
+  "area": "mcalester",
+  "time": "6:00 PM",
+  "venue": "BierKraft",
+  "address": "925 E Washington Ave, McAlester, OK 74501",
+  "description": "The Dire Dogs take over the BierKraft taproom with their regular setlist mixed with classic Christmas carols. No cover.",
+  "source": "https://www.facebook.com/events/1132540866421285/",
+  "free": true
+ },
+ {
   "id": "e508",
   "date": "2026-12-13",
   "title": "8th Annual Okie Christmas Toy Run",
@@ -5291,6 +5345,20 @@
   "indoor": true,
   "xmas": "more",
   "source": "https://www.ticketmaster.com/choctaw-grand-theater-boletos-durant/venue/99275"
+ },
+ {
+  "id": "e639",
+  "date": "2026-12-14",
+  "title": "Reason For the Season",
+  "category": "community",
+  "area": "idabel-broken-bow",
+  "time": "6:30 PM",
+  "venue": "Broken Bow City Park",
+  "address": "1211 James Butler Dr, Broken Bow, OK 74728",
+  "description": "A live nativity with live animals and an outdoor Christmas music service from local churches, held alongside Winter Wonderland at Broken Bow City Park.",
+  "source": "https://www.facebook.com/events/968695622717888/",
+  "free": true,
+  "xmas": "more"
  },
  {
   "id": "e629",
@@ -5335,6 +5403,20 @@
   ],
   "indoor": true,
   "source": "https://www.bandsintown.com/a/1116636-bo-phillips-band"
+ },
+ {
+  "id": "e638",
+  "date": "2026-12-17",
+  "title": "USDA Food Distribution at All Saints",
+  "category": "community",
+  "area": "mcalester",
+  "time": "5:00 - 7:00 PM",
+  "venue": "All Saints Episcopal Church",
+  "address": "325 E Washington Ave, McAlester, OK 74501",
+  "description": "All Saints hands out USDA food boxes on the third Thursday of every month. Drive-through: enter at Adams St, bring your ID and stay in your car, and volunteers will load you up.",
+  "source": "https://www.facebook.com/events/1640304490395566/",
+  "organizer": "All Saints Episcopal Church",
+  "free": true
  },
  {
   "id": "e135",
@@ -5479,6 +5561,20 @@
   "address": "325 E Washington Ave, McAlester, OK 74501",
   "description": "A quiet, contemplative holiday service for anyone carrying grief, anger, doubt or fear this season. All are welcome.",
   "source": "https://www.facebook.com/events/1679431040640936/",
+  "xmas": "more"
+ },
+ {
+  "id": "e640",
+  "date": "2026-12-24",
+  "title": "Christmas Eve Service",
+  "category": "community",
+  "area": "mcalester",
+  "time": "6:00 PM",
+  "venue": "All Saints Episcopal Church",
+  "address": "325 E Washington Ave, McAlester, OK 74501",
+  "description": "All are welcome to join this celebration of the coming of the Christ child.",
+  "source": "https://www.facebook.com/events/1014839474242675/",
+  "free": true,
   "xmas": "more"
  },
  {
@@ -6134,86 +6230,5 @@
   "free": true,
   "kids": true,
   "indoor": true
- },
- {
-  "id": "e636",
-  "date": "2026-12-12",
-  "title": "Dire Dogs - Live!",
-  "category": "music",
-  "area": "mcalester",
-  "time": "6:00 PM",
-  "venue": "BierKraft",
-  "address": "925 E Washington Ave, McAlester, OK 74501",
-  "description": "The Dire Dogs take over the BierKraft taproom with their regular setlist mixed with classic Christmas carols. No cover.",
-  "source": "https://www.facebook.com/events/1132540866421285/",
-  "free": true
- },
- {
-  "id": "e637",
-  "date": "2026-12-04",
-  "title": "City of Lights Christmas Parade",
-  "category": "festivals",
-  "area": "idabel-broken-bow",
-  "time": "7:00 PM",
-  "venue": "Choctaw Village Shopping Center",
-  "address": "812 E Lincoln Rd, Idabel, OK 74745",
-  "description": "Idabel's 34th Annual City of Lights Christmas Parade. This year's theme is Songs of the Season, with lighted floats bringing favorite Christmas songs to life.",
-  "source": "https://www.facebook.com/events/1459778806220525/",
-  "free": true,
-  "xmas": "parade"
- },
- {
-  "id": "e638",
-  "date": "2026-12-17",
-  "title": "USDA Food Distribution at All Saints",
-  "category": "community",
-  "area": "mcalester",
-  "time": "5:00 - 7:00 PM",
-  "venue": "All Saints Episcopal Church",
-  "address": "325 E Washington Ave, McAlester, OK 74501",
-  "description": "All Saints hands out USDA food boxes on the third Thursday of every month. Drive-through: enter at Adams St, bring your ID and stay in your car, and volunteers will load you up.",
-  "source": "https://www.facebook.com/events/1640304490395566/",
-  "organizer": "All Saints Episcopal Church",
-  "free": true
- },
- {
-  "id": "e639",
-  "date": "2026-12-14",
-  "title": "Reason For the Season",
-  "category": "community",
-  "area": "idabel-broken-bow",
-  "time": "6:30 PM",
-  "venue": "Broken Bow City Park",
-  "address": "1211 James Butler Dr, Broken Bow, OK 74728",
-  "description": "A live nativity with live animals and an outdoor Christmas music service from local churches, held alongside Winter Wonderland at Broken Bow City Park.",
-  "source": "https://www.facebook.com/events/968695622717888/",
-  "free": true,
-  "xmas": "more"
- },
- {
-  "id": "e640",
-  "date": "2026-12-24",
-  "title": "Christmas Eve Service",
-  "category": "community",
-  "area": "mcalester",
-  "time": "6:00 PM",
-  "venue": "All Saints Episcopal Church",
-  "address": "325 E Washington Ave, McAlester, OK 74501",
-  "description": "All are welcome to join this celebration of the coming of the Christ child.",
-  "source": "https://www.facebook.com/events/1014839474242675/",
-  "free": true,
-  "xmas": "more"
- },
- {
-  "id": "e641",
-  "date": "2026-12-07",
-  "title": "Adult Pom Fitness",
-  "category": "community",
-  "area": "mcalester",
-  "time": "7:00 PM",
-  "venue": "Pam's Academy of Dance",
-  "address": "421 E Cherokee Ave, McAlester, OK 74501",
-  "description": "High-energy, beginner-friendly pom fitness class. Live out your Dallas Cowboys Cheerleader dreams and move and feel great after.",
-  "source": "https://www.facebook.com/events/1600823001345321/"
  }
 ]
