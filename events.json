@@ -4026,7 +4026,7 @@
   "time": "6:00 PM",
   "venue": "Spaceship Earth Coffee",
   "address": "345 E Choctaw Ave, McAlester, OK 74501",
-  "description": "Monthly chess night aboard Spaceship Earth. Each player tracks wins and losses through the night.",
+  "description": "Monthly chess night aboard Spaceship Earth. Each player tracks wins and losses through the night, and the top player wins a $20 Spaceship Earth gift card.",
   "source": "https://www.facebook.com/events/2048702209083271/"
  },
  {
@@ -4076,10 +4076,11 @@
   "title": "One Day of HOPE",
   "category": "community",
   "area": "mcalester",
-  "time": "11:30 AM",
+  "time": "11:30 AM-1:00 PM",
   "address": "1210 E Cherokee, McAlester, OK 74501",
   "description": "A celebration supporting the women and children at Hope House.",
-  "venue": "Hope House"
+  "venue": "Hope House",
+  "source": "https://www.facebook.com/events/1828591671823199/"
  },
  {
   "id": "e586",
@@ -4108,6 +4109,18 @@
   "xmas": "parade",
   "organizer": "FirstBank",
   "source": "https://www.facebook.com/events/1670739598032098/"
+ },
+ {
+  "id": "e648",
+  "date": "2026-12-03",
+  "title": "Focus Up: Basic Photography",
+  "category": "community",
+  "area": "mcalester",
+  "time": "5:30 PM-6:00 PM",
+  "venue": "McAlester Public Library",
+  "address": "401 N 2nd St, McAlester, OK 74501",
+  "description": "A beginner-friendly look at light, composition, and camera basics for teens and adults.",
+  "source": "https://www.themcalesterminute.com/p/mcalester-s-week-nov-30-dec-6"
  },
  {
   "id": "e131",
@@ -4267,6 +4280,18 @@
   "xmas": "parade"
  },
  {
+  "id": "e647",
+  "date": "2026-12-04",
+  "title": "Stone Creek Outdoor Living Ribbon Cutting",
+  "category": "community",
+  "area": "mcalester",
+  "time": "12:00 PM",
+  "venue": "Stone Creek Outdoor Living",
+  "address": "5048 US Hwy 69, McAlester, OK 74501",
+  "description": "Join the McAlester Area Chamber of Commerce in welcoming Stone Creek Outdoor Living.",
+  "source": "https://www.themcalesterminute.com/p/mcalester-s-week-nov-30-dec-6"
+ },
+ {
   "id": "e132",
   "date": "2026-12-05",
   "title": "Darius Rucker",
@@ -4279,7 +4304,8 @@
   "performer": [
    "Darius Rucker"
   ],
-  "indoor": true
+  "indoor": true,
+  "source": "https://www.ticketmaster.com/choctaw-grand-theater-boletos-durant/venue/99275"
  },
  {
   "id": "e143",
@@ -4617,6 +4643,33 @@
   "description": "More than 50 vendors with handmade items, crafts, and new and vintage goods. A little bit of everything for holiday shopping.",
   "source": "https://www.facebook.com/events/1348048710680050/",
   "xmas": "market"
+ },
+ {
+  "id": "e645",
+  "date": "2026-12-05",
+  "title": "LEGO Ornament Build with OKLUG",
+  "category": "community",
+  "area": "mcalester",
+  "time": "10:00 AM-12:00 PM",
+  "venue": "McAlester Public Library",
+  "address": "401 N 2nd St, McAlester, OK 74501",
+  "description": "The Oklahoma LEGO User Group brings the bricks. Build a holiday ornament, and the best one wins a LEGO set.",
+  "source": "https://www.themcalesterminute.com/p/mcalester-s-week-nov-30-dec-6",
+  "kids": true
+ },
+ {
+  "id": "e646",
+  "date": "2026-12-05",
+  "title": "Christmas Storytime with Alexandria Williams",
+  "category": "community",
+  "area": "mcalester",
+  "time": "11:00 AM-12:00 PM",
+  "venue": "Harper and Grey House",
+  "address": "110 E Choctaw Ave, McAlester, OK 74501",
+  "description": "A festive storytime with local author Alexandria Williams, plus signed copies of her newest Gidgett the Pretty Kitty Detective book.",
+  "source": "https://www.themcalesterminute.com/p/mcalester-s-week-nov-30-dec-6",
+  "kids": true,
+  "xmas": "more"
  },
  {
   "id": "e557",
@@ -5448,6 +5501,21 @@
   "id": "e400"
  },
  {
+  "id": "e644",
+  "date": "2026-12-18",
+  "endDate": "2026-12-22",
+  "title": "5 Days of Christmas at Choctaw Landing",
+  "category": "festivals",
+  "area": "idabel-broken-bow",
+  "time": "4:00 PM-7:00 PM",
+  "venue": "Choctaw Landing Casino & Resort",
+  "address": "272 N State Highway 259A, Broken Bow, OK 74728",
+  "description": "Five festive days of holiday fun at Choctaw Landing. Visit Santa and his reindeer, snap photos, and share your Christmas wish list. Santa hours: Fri Dec 18, 4-7 PM; Sat Dec 19 and Sun Dec 20, 11 AM-2 PM and 4-7 PM; Mon Dec 21 and Tue Dec 22, 10 AM-1 PM and 3-6 PM. Holiday Market in the conference rooms Dec 18-20, 11 AM-8 PM.",
+  "source": "https://www.facebook.com/events/977654851811732/",
+  "kids": true,
+  "xmas": "santa"
+ },
+ {
   "id": "e136",
   "date": "2026-12-19",
   "title": "Nickelback",
@@ -5650,6 +5718,18 @@
   "address": "28 Old Hochatown Rd, Broken Bow, OK 74728",
   "description": "New Year's Eve with Aaron Owens at Hochatown Saloon.",
   "source": "https://www.bandsintown.com/v/10031821-hochatown-saloon"
+ },
+ {
+  "id": "e649",
+  "date": "2026-12-31",
+  "title": "3rd Annual New Year's Eve Barrel Race",
+  "category": "sports",
+  "area": "mcalester",
+  "time": "2:00 PM",
+  "venue": "Lightning C Arena",
+  "address": "210 Lightning C Arena Rd, McAlester, OK 74501",
+  "description": "Third annual New Year's Eve barrel race. Books open December 15. AR Elite and BBR approved. Enter on Saddlebook or in person.",
+  "source": "https://www.facebook.com/events/1493899265944870/"
  },
  {
   "id": "e303",
