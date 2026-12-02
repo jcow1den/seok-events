@@ -6310,5 +6310,59 @@
   "free": true,
   "kids": true,
   "indoor": true
+ },
+ {
+  "id": "e650",
+  "date": "2026-12-21",
+  "title": "Sensory Santa at REHABVISIONS",
+  "category": "community",
+  "area": "mcalester",
+  "time": "4:00-6:00 PM",
+  "venue": "RehabVisions",
+  "address": "1309 E Wade Watts Ave, McAlester, OK 74501",
+  "description": "A free sensory-friendly visit with Santa at RehabVisions: dimmed lights, no overhead music, and sensory-friendly activities. Come in pajamas or whatever feels comfortable; a sensory-trained Santa and staff welcome children of all abilities and their families.",
+  "free": true,
+  "xmas": "santa",
+  "source": "https://www.facebook.com/events/1482861034035221/"
+ },
+ {
+  "id": "e651",
+  "date": "2026-12-13",
+  "title": "Letters to Santa",
+  "category": "community",
+  "area": "poteau",
+  "time": "10:00 AM-2:00 PM",
+  "venue": "Lowery Museum",
+  "address": "303 Dewey Ave, Poteau, OK 74953",
+  "description": "Kids color and write their wish lists at the Lowery Museum, then mail them through the Poteau Chamber and Martin Dunn Santa Mailbox. Add a mailing address and Santa writes back with a personal note and a Magic Key.",
+  "xmas": "santa",
+  "source": "https://myemail.constantcontact.com/Seasonal-Smiles---Chamber-Highlights-Inside.html?soid=1110033264453&aid=s1zqJGE-Z5I"
+ },
+ {
+  "id": "e652",
+  "date": "2026-12-18",
+  "title": "Christmas Pancakes and Pajamas",
+  "category": "community",
+  "area": "poteau",
+  "time": "5:00-7:00 PM",
+  "venue": "Lowery Museum",
+  "address": "303 Dewey Ave, Poteau, OK 74953",
+  "description": "Christmas Pancakes and Pajamas at the Lowery Museum: warm pancakes, a Santa meet and greet, and plenty of holiday giggles. Bring your coziest pajamas and your biggest holiday appetite.",
+  "xmas": "santa",
+  "source": "https://myemail.constantcontact.com/Seasonal-Smiles---Chamber-Highlights-Inside.html?soid=1110033264453&aid=s1zqJGE-Z5I"
+ },
+ {
+  "id": "e653",
+  "date": "2026-12-16",
+  "title": "Open House & Christmas Concert",
+  "category": "music",
+  "area": "poteau",
+  "time": "6:30-8:30 PM",
+  "venue": "LeFlore County Museum",
+  "address": "303 Dewey Ave, Poteau, OK 74953",
+  "description": "Open house and Christmas concert at the LeFlore County Museum with The Al Grzech Trio and special musical guests. Free admission.",
+  "free": true,
+  "xmas": "more",
+  "source": "https://myemail.constantcontact.com/Seasonal-Smiles---Chamber-Highlights-Inside.html?soid=1110033264453&aid=s1zqJGE-Z5I"
  }
 ]
