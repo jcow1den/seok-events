@@ -6465,5 +6465,31 @@
   "kids": true,
   "xmas": "more",
   "source": "https://allevents.in/atoka-ok/christmas"
+ },
+ {
+  "id": "e661",
+  "date": "2026-12-05",
+  "title": "Annual Feed the Community FREE Lunch",
+  "category": "community",
+  "area": "hugo-antlers",
+  "time": "11:30 AM",
+  "venue": "Jay Hodge Dodge of Hugo",
+  "address": "2505 E Jackson St, Hugo, OK 74743",
+  "description": "3rd annual free community lunch from Jay Hodge Dodge of Hugo: a Buffalo Grill BBQ sandwich with chips, a drink and dessert, free for everyone. K95.5 will be on site from 11 AM. Lunch runs until the food is gone.",
+  "source": "https://www.facebook.com/events/2132369454307683/"
+ },
+ {
+  "id": "e662",
+  "date": "2026-12-12",
+  "title": "Atoka Christmas Parade",
+  "category": "festivals",
+  "area": "atoka",
+  "time": "6:00 PM",
+  "venue": "Downtown Atoka",
+  "address": "Main St, Atoka, OK 74525",
+  "description": "The City of Atoka's annual Christmas parade rolls through downtown, followed by an outdoor showing of The Grinch. Rescheduled from Dec 5 due to weather.",
+  "kids": true,
+  "xmas": "parade",
+  "source": "https://www.texasbreaking.news/article/841ddd48-b252-43b1-93c0-fa3d5bfdef4a"
  }
 ]
