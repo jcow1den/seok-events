@@ -4923,11 +4923,12 @@
   "title": "Winter Pull Classic: Truck and Tractor Pull",
   "category": "sports",
   "area": "mcalester",
-  "time": "See host for times",
+  "time": "Doors 6:00 PM, pulls 7:00 PM (Dec 11-12)",
   "venue": "Southeast Expo Center & Motor Speedway",
   "address": "4500 W US-270, McAlester, OK 74501",
-  "description": "Truck and tractor pulls at the Expo Center.",
-  "endDate": "2026-12-12"
+  "description": "Two nights of truck and tractor pulling at the Southeast Expo Center. Doors open at 6:00 PM and the action starts at 7:00 PM.",
+  "endDate": "2026-12-12",
+  "source": "https://allevents.in/mcalester/winter-pull-classic-truck-and-tractor-pull/200030913797615"
  },
  {
   "id": "e293",
@@ -6505,5 +6506,45 @@
   "kids": true,
   "xmas": "santa",
   "source": "https://facebook.com/100057272207508/posts/pfbid02sjTQJWxNDBae2Aiy5ss1Nqx1tYqXg3L8b79SoncSgnyMJwrnozTdtbvQmGw8sMDTl/"
+ },
+ {
+  "id": "e664",
+  "date": "2026-12-05",
+  "title": "Friendsgiving at Red Star Bar",
+  "category": "community",
+  "area": "hugo-antlers",
+  "time": "12:00 PM",
+  "venue": "Red Star Bar",
+  "address": "1414 E Jackson St, Hugo, OK 74743",
+  "description": "Friendsgiving at Red Star Bar in Hugo. Good food, cold drinks, plenty of laughs, and the people who make this place feel like home. Some people start as friends and end up becoming family, and that is exactly what they have got at Red Star.",
+  "free": true,
+  "source": "https://www.facebook.com/events/1649605899947902/"
+ },
+ {
+  "id": "e665",
+  "date": "2026-12-05",
+  "title": "Mr Grinch at Lavender and Lace",
+  "category": "community",
+  "area": "hugo-antlers",
+  "time": "11:00 AM - 1:00 PM",
+  "venue": "Lavender and Lace",
+  "address": "905 E Jackson St, Hugo, OK 74743",
+  "description": "The Grinch is coming to Lavender and Lace in Hugo. Bring the kiddos, bring your friends, or come get your own picture taken with Mr. Grinch. Take as many photos as you would like with your phone, and every participant gets one FREE Polaroid photo to take home as a Christmas keepsake.",
+  "free": true,
+  "kids": true,
+  "xmas": "more",
+  "source": "https://www.facebook.com/events/1871828274022862/"
+ },
+ {
+  "id": "e666",
+  "date": "2026-12-31",
+  "title": "McAlester Country Club New Year's Eve Party",
+  "category": "music",
+  "area": "mcalester",
+  "time": "Doors 7:00 PM, band 8:00 PM",
+  "venue": "McAlester Country Club",
+  "address": "1500 Country Club Rd, McAlester, OK 74501",
+  "description": "New Year's Eve party at the McAlester Country Club with The Big Cheese playing your favorite tunes. Disco balls, sparkly jumpsuits, and a dance floor that never empties. Guests are invited to wear anything shiny, metallic, or flared. Admission at the door: $25 non-members, $20 members.",
+  "source": "https://www.facebook.com/events/1713465913743177/"
  }
 ]
