@@ -6546,5 +6546,43 @@
   "address": "1500 Country Club Rd, McAlester, OK 74501",
   "description": "New Year's Eve party at the McAlester Country Club with The Big Cheese playing your favorite tunes. Disco balls, sparkly jumpsuits, and a dance floor that never empties. Guests are invited to wear anything shiny, metallic, or flared. Admission at the door: $25 non-members, $20 members.",
   "source": "https://www.facebook.com/events/1713465913743177/"
- }
+ },
+ {
+  "id": "e667",
+  "date": "2026-12-20",
+  "title": "Dirty Santa: Bookish Edition",
+  "category": "community",
+  "area": "idabel-broken-bow",
+  "time": "5:00 PM",
+  "venue": "The TBR Bookstore",
+  "address": "104 N Main St, Broken Bow, OK 74728",
+  "description": "Dirty Santa book exchange at The TBR Bookstore. No need to bring a book, it is included with your ticket, along with cookies and drinks. Only 25 spots. Tickets $30 per person.",
+  "xmas": "more",
+  "source": "https://www.facebook.com/events/1580883510727243/"
+},
+ {
+  "id": "e668",
+  "date": "2026-12-08",
+  "title": "Virtual Dementia Tour",
+  "category": "community",
+  "area": "mcalester",
+  "time": "10:00 AM-2:00 PM",
+  "venue": "Pittsburg County OSU Extension Center",
+  "address": "707 W Electric Ave, McAlester, OK 74501",
+  "description": "Walk in someone else's shoes with the Virtual Dementia Tour. Sessions take about 30 minutes, first come, first served. Call the Extension office at 918-423-4120 to schedule.",
+  "source": "https://www.facebook.com/events/1162752222811116/"
+},
+ {
+  "id": "e669",
+  "date": "2026-12-25",
+  "title": "Christmas Buffet at Chop House",
+  "category": "community",
+  "area": "hugo-antlers",
+  "time": "11:00 AM-7:00 PM",
+  "venue": "Chop House, Choctaw Casino & Resort \u2013 Grant",
+  "address": "1516 US-271, Grant, OK 74738",
+  "description": "Christmas buffet at Chop House. Adults $50, children $25, children 4 and under eat free. Reservations: https://bit.ly/3P2v8xQ",
+  "xmas": "more",
+  "source": "https://www.facebook.com/events/1697271318474156/"
+}
 ]
