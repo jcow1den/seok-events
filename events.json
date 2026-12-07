@@ -6559,7 +6559,7 @@
   "description": "Dirty Santa book exchange at The TBR Bookstore. No need to bring a book, it is included with your ticket, along with cookies and drinks. Only 25 spots. Tickets $30 per person.",
   "xmas": "more",
   "source": "https://www.facebook.com/events/1580883510727243/"
-},
+ },
  {
   "id": "e668",
   "date": "2026-12-08",
@@ -6571,7 +6571,7 @@
   "address": "707 W Electric Ave, McAlester, OK 74501",
   "description": "Walk in someone else's shoes with the Virtual Dementia Tour. Sessions take about 30 minutes, first come, first served. Call the Extension office at 918-423-4120 to schedule.",
   "source": "https://www.facebook.com/events/1162752222811116/"
-},
+ },
  {
   "id": "e669",
   "date": "2026-12-25",
@@ -6584,5 +6584,80 @@
   "description": "Christmas buffet at Chop House. Adults $50, children $25, children 4 and under eat free. Reservations: https://bit.ly/3P2v8xQ",
   "xmas": "more",
   "source": "https://www.facebook.com/events/1697271318474156/"
-}
+ },
+ {
+  "id": "e670",
+  "date": "2027-01-01",
+  "title": "First Day Hike at Beavers Bend State Park",
+  "category": "community",
+  "area": "idabel-broken-bow",
+  "time": "9:00 AM",
+  "venue": "Forest Heritage Center, Beavers Bend State Park",
+  "address": "4350 S Hwy 259A, Broken Bow, OK 74728",
+  "description": "Start 2027 on the trail with two free guided First Day Hikes at Beavers Bend State Park. 9:00 AM: one-mile Heritage Tree Trail, meet at the Forest Heritage Center. 2:00 PM: one-mile Cedar Bluff Trail, meet at the trailhead across from Dogwood Campground. Easy to moderate and free.",
+  "source": "https://www.facebook.com/events/1472170085051246/"
+ },
+ {
+  "id": "e671",
+  "date": "2026-12-12",
+  "title": "Pine Needle Basketry with Judy Glenn from With Love Weaving",
+  "category": "community",
+  "area": "idabel-broken-bow",
+  "time": "10:00 AM-3:00 PM",
+  "venue": "Museum of the Red River",
+  "address": "812 E Lincoln Rd, Idabel, OK 74745",
+  "description": "Hands-on beginner class in pine needle basketry with Judy Glenn from With Love Weaving. Learn the techniques to make your own pine needle basket. Bring a snack or cold lunch. $50 per person, ages 14 and up, 20 spots max.",
+  "source": "https://www.facebook.com/events/2711212739332652/"
+ },
+ {
+  "id": "e672",
+  "date": "2026-12-21",
+  "title": "SEAT IN THE HEAT (10,000 dollar drawing)",
+  "category": "community",
+  "area": "mcalester",
+  "time": "7:00 PM",
+  "venue": "Pink Pop Boutique",
+  "address": "30 E Choctaw Ave, McAlester, OK 74501",
+  "description": "Warm seat with a great view of the stage right across from the McAlester $10,000 Drawing. $35 per person includes food and beverages. Limited seating, message Pink Pop to reserve.",
+  "xmas": "more",
+  "source": "https://www.facebook.com/events/1762493948161856/"
+ },
+ {
+  "id": "e673",
+  "date": "2026-12-12",
+  "title": "Santa's Magical Fly-In",
+  "category": "community",
+  "area": "mcalester",
+  "time": "5:00-7:00 PM",
+  "venue": "McAlester Regional Airport",
+  "address": "104 Airport Dr, McAlester, OK 74501",
+  "description": "Santa trades his sleigh for a jet and lands in McAlester. The reindeer get the night off.",
+  "xmas": "santa",
+  "source": "https://www.themcalesterminute.com/p/the-reindeer-got-the-week-off"
+ },
+ {
+  "id": "e674",
+  "date": "2026-12-12",
+  "title": "Christmas Gift Charity Cornhole Tournament",
+  "category": "community",
+  "area": "mcalester",
+  "time": "6:00 PM",
+  "venue": "Great Balls of Fire",
+  "address": "3003 Elks Rd, McAlester, OK 74501",
+  "description": "Charity cornhole tournament. Enter with $20 plus $20 in new, unwrapped toys, or just pay $40. Half the pot goes to player payouts and half to local kids' Christmas. Trophies for the top 3 teams.",
+  "xmas": "more",
+  "source": "https://www.themcalesterminute.com/p/the-reindeer-got-the-week-off"
+ },
+ {
+  "id": "e675",
+  "date": "2026-12-09",
+  "title": "Jiffy Lube Ribbon Cutting",
+  "category": "community",
+  "area": "mcalester",
+  "time": "12:00 PM",
+  "venue": "Jiffy Lube",
+  "address": "1111 Tanglewood Dr, McAlester, OK 74501",
+  "description": "Join the Chamber in welcoming Jiffy Lube to McAlester with a ribbon cutting.",
+  "source": "https://www.themcalesterminute.com/p/the-reindeer-got-the-week-off"
+ }
 ]
