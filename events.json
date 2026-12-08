@@ -6659,5 +6659,44 @@
   "address": "1111 Tanglewood Dr, McAlester, OK 74501",
   "description": "Join the Chamber in welcoming Jiffy Lube to McAlester with a ribbon cutting.",
   "source": "https://www.themcalesterminute.com/p/the-reindeer-got-the-week-off"
+ },
+ {
+  "id": "e676",
+  "date": "2026-12-20",
+  "title": "A Merry McAlester Christmas",
+  "category": "music",
+  "area": "mcalester",
+  "time": "4:00 PM",
+  "venue": "S. Arch Thompson Auditorium",
+  "address": "201 E Adams Ave, McAlester, OK 74501",
+  "description": "The Oklahoma Community Orchestra takes Christmas on the road to McAlester for its second annual A Merry McAlester Christmas concert: The Nutcracker Suite, Sleigh Ride, Christmas at the Movies, and a sing-along finale. Admission is one non-perishable food item per person, donated to Shared Blessings.",
+  "xmas": "more",
+  "source": "https://www.facebook.com/events/2440817783411650/"
+ },
+ {
+  "id": "e677",
+  "date": "2026-12-18",
+  "title": "Pink Pop Gingerbread House Competition",
+  "category": "community",
+  "area": "mcalester",
+  "time": "6:00 PM",
+  "venue": "Pink Pop Boutique",
+  "address": "30 E Choctaw Ave, McAlester, OK 74501",
+  "description": "Decorate a gingerbread house in 45 minutes, with houses and decorating supplies provided. Admission $25 per person, only 16 spots. Prizes: a $50 Pink Pop gift card for first place and $25 for runner up.",
+  "xmas": "more",
+  "source": "https://www.facebook.com/events/1886658755699260/"
+ },
+ {
+  "id": "e678",
+  "date": "2026-12-12",
+  "title": "Madill Christmas Parade",
+  "category": "festivals",
+  "area": "durant",
+  "time": "6:30 PM",
+  "venue": "Downtown Madill",
+  "address": "Main St, Madill, OK 73446",
+  "description": "Madill's Christmas parade rolls down Main Street. Worth the drive from Durant and the lake towns.",
+  "xmas": "parade",
+  "source": "https://americandreamrealtyok.com/texoma-tattler-deck-the-square/"
  }
 ]
