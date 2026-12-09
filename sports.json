@@ -102,6 +102,11 @@
   "path": "Playoff path: semifinal win Nov 27, Class 4A championship Dec 7 at noon at Chad Richison Stadium, University of Central Oklahoma.",
   "scores": [
    {
+    "date": "2026-12-07",
+    "title": "Broken Bow 39, Sallisaw 23",
+    "note": "Dec 7 · Class 4A championship · Chad Richison Stadium, Edmond · Broken Bow's fifth state title, first since 1989"
+   },
+   {
     "date": "2026-11-27",
     "note": "Nov 27 · Class 4A semifinal · at East Central University, Ada",
     "title": "Broken Bow 46, Fort Gibson 15"
@@ -148,22 +153,7 @@
    }
   ],
   "title": "Football: Playoffs & Scores",
-  "upcoming": [
-   {
-    "address": "100 N University Dr, Edmond, OK 73034",
-    "date": "2026-12-07",
-    "link": "https://www.maxpreps.com/ok/broken-bow/broken-bow-savages/football/schedule/",
-    "linkLabel": "Broken Bow schedule on MaxPreps",
-    "note": "Class 4A championship. Postponed from Sat, Dec 5 by the OSSAA due to a severe weather threat. Rematch of Sallisaw's 36-35 regular-season win over Broken Bow on Sept 25.",
-    "tags": [
-     "Championship game",
-     "Class 4A"
-    ],
-    "time": "12:00 PM",
-    "title": "Broken Bow (12-1) vs Sallisaw (13-0)",
-    "venue": "Chad Richison Stadium, University of Central Oklahoma"
-   }
-  ]
+  "upcoming": []
  },
  "spring": {
   "intro": "Off-season right now. This panel is ready for spring 2027 schedules, scores, and tournaments.",
