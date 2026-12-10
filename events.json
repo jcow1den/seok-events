@@ -6737,5 +6737,43 @@
   "description": "Oklahoma Shakespearean Festival presents A Christmas Carol. Friday, December 11 at 7:00 PM, Saturday, December 12 at 2:00 PM and 7:00 PM. $10 per ticket; call 580-745-2696.",
   "xmas": "more",
   "source": "https://www.se.edu/series/a-christmas-carol/"
+ },
+ {
+  "id": "e682",
+  "date": "2026-12-24",
+  "title": "Christmas Eve Candlelight Service",
+  "category": "community",
+  "area": "idabel-broken-bow",
+  "time": "6:00 PM",
+  "venue": "First Methodist Broken Bow",
+  "address": "209 E Memorial, Broken Bow, OK 74728",
+  "description": "Christmas Eve worship with Holy Communion and candlelight at First Methodist Broken Bow. Everyone is welcome.",
+  "xmas": "more",
+  "source": "https://www.facebook.com/events/1209967134903227/"
+ },
+ {
+  "id": "e683",
+  "date": "2027-01-09",
+  "title": "Winter Gravel Ride Series",
+  "category": "sports",
+  "area": "mcalester",
+  "time": "8:00 AM",
+  "venue": "Spaceship Earth Coffee",
+  "address": "345 E Choctaw Ave, McAlester, OK 74501",
+  "description": "Group gravel ride out of Spaceship Earth Coffee. Riders pull out at 8:30 AM to convoy to the start, with several out-and-back route lengths to choose from. Unsupported, so bring food, water, and a way to fix a flat. Tailgate at the start and finish until the last rider is in.",
+  "source": "https://www.facebook.com/events/1863067031497629/"
+ },
+ {
+  "id": "e684",
+  "date": "2026-12-12",
+  "title": "Christmas at the Fort",
+  "category": "community",
+  "area": "hugo-antlers",
+  "time": "1:00 PM-3:00 PM",
+  "venue": "Fort Towson Historic Site",
+  "address": "896 N 4375 Rd, Fort Towson, OK 74735",
+  "description": "Free living-history Christmas at Fort Towson in the 1860s: 19th-century traditions and a soldier in an 1860s military camp awaiting packages from home. Ceremonial cannon firing at 2:40 PM.",
+  "xmas": "more",
+  "source": "https://www.okhistory.org/about/pressrelease?id=236962"
  }
 ]
