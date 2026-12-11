@@ -452,6 +452,7 @@ dialog.wxd{overflow-x:hidden}
 .drv p{margin:4px 0 0;font-size:14px;color:var(--muted)}
 /* Subscribe */
 .sub-acts{display:flex;gap:8px;flex-wrap:wrap}
+.email-embed iframe{width:100%;max-width:480px;height:320px;border:1px solid var(--line);border-radius:8px;background:#fff}
 .row .sep{flex:0 0 100%;height:0;margin:0}  /* Free / Kid-friendly / Indoors start their own line */
 .leaflet-tooltip.cnt{background:transparent;border:0;box-shadow:none;color:#fff;font:800 13px/1 var(--body);padding:0}
 .leaflet-tooltip.cnt:before{display:none}
@@ -635,6 +636,13 @@ dialog.wxd{overflow-x:hidden}
         <button class="btn" id="cal-copy" type="button">Copy feed link</button>
       </div>
       <p class="note" id="cal-note">Google Calendar can take up to a day to pick up new events.</p>
+    </section>
+
+    <section class="panel" id="email-list" aria-labelledby="email-h">
+      <h2 id="email-h">Get the weekend list by email</h2>
+      <p><b>This Weekend in Southeast Oklahoma</b>, every Friday. The best of the weekend, parades, markets, music, all in one email. Free.</p>
+      <div class="email-embed"><iframe src="https://thisweekendinsoutheastoklahoma.substack.com/embed" title="Sign up for This Weekend in Southeast Oklahoma" frameborder="0" scrolling="no"></iframe></div>
+      <p class="note">Prefer to sign up on Substack? <a href="https://thisweekendinsoutheastoklahoma.substack.com/subscribe" target="_blank" rel="noopener">Subscribe here</a>.</p>
     </section>
 
     <section class="panel" id="submit" aria-labelledby="sub-h">
