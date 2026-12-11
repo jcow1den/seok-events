@@ -51,6 +51,18 @@
     "title": "Freshman: McAlester vs Broken Bow",
     "venue": ""
    }
+  ],
+  "scores": [
+   {
+    "date": "2026-12-08",
+    "title": "McAlester 63, Tulsa Will Rogers 43",
+    "note": "Dec 8 \u00b7 home opener \u00b7 Buffaloes\u2019 second win of the week"
+   },
+   {
+    "date": "2026-12-07",
+    "title": "McAlester 75, Poteau 72",
+    "note": "Dec 7 \u00b7 at Poteau \u00b7 Buffaloes rallied from 16 down in the first half"
+   }
   ]
  },
  "college": {
@@ -59,22 +71,22 @@
   "scores": [
    {
     "date": "2026-11-20",
-    "note": "Nov 20 · Desert Financial Arena, Tempe",
+    "note": "Nov 20 \u00b7 Desert Financial Arena, Tempe",
     "title": "Oklahoma State 28, Arizona State 10"
    },
    {
     "date": "2026-11-15",
-    "note": "Nov 15 · Lloyd Noble Center, Norman",
+    "note": "Nov 15 \u00b7 Lloyd Noble Center, Norman",
     "title": "Penn State 41, Oklahoma 0"
    },
    {
     "date": "2026-11-13",
-    "note": "Nov 13 · Gallagher-Iba Arena, sellout 12,527",
+    "note": "Nov 13 \u00b7 Gallagher-Iba Arena, sellout 12,527",
     "title": "Oklahoma State 27, Nebraska 6"
    },
    {
     "date": "2026-11-08",
-    "note": "Nov 8 · Gallagher-Iba Arena, home opener",
+    "note": "Nov 8 \u00b7 Gallagher-Iba Arena, home opener",
     "title": "Oklahoma State 45, Drexel 0"
    }
   ],
@@ -104,51 +116,51 @@
    {
     "date": "2026-12-07",
     "title": "Broken Bow 39, Sallisaw 23",
-    "note": "Dec 7 · Class 4A championship · Chad Richison Stadium, Edmond · Broken Bow's fifth state title, first since 1989"
+    "note": "Dec 7 \u00b7 Class 4A championship \u00b7 Chad Richison Stadium, Edmond \u00b7 Broken Bow's fifth state title, first since 1989"
    },
    {
     "date": "2026-11-27",
-    "note": "Nov 27 · Class 4A semifinal · at East Central University, Ada",
+    "note": "Nov 27 \u00b7 Class 4A semifinal \u00b7 at East Central University, Ada",
     "title": "Broken Bow 46, Fort Gibson 15"
    },
    {
     "date": "2026-11-20",
-    "note": "Nov 20 · Class 4A quarterfinal · at Weatherford",
+    "note": "Nov 20 \u00b7 Class 4A quarterfinal \u00b7 at Weatherford",
     "title": "Broken Bow 51, Weatherford 49"
    },
    {
     "date": "2026-11-13",
-    "note": "Nov 13 · Class 4A first round · Broken Bow Memorial Stadium",
+    "note": "Nov 13 \u00b7 Class 4A first round \u00b7 Broken Bow Memorial Stadium",
     "title": "Broken Bow 45, Wagoner 14"
    },
    {
     "date": "2026-11-06",
-    "note": "Week 10 · Broken Bow finishes 9-1",
+    "note": "Week 10 \u00b7 Broken Bow finishes 9-1",
     "title": "Broken Bow 37, Mannford 7"
    },
    {
     "date": "2026-11-06",
-    "note": "Nov 6 · at Del City",
+    "note": "Nov 6 \u00b7 at Del City",
     "title": "Del City 45, McAlester 16"
    },
    {
     "date": "2026-10-30",
-    "note": "Oct 30 · in McAlester",
+    "note": "Oct 30 \u00b7 in McAlester",
     "title": "Bishop Kelley 45, McAlester 28"
    },
    {
     "date": "2026-10-23",
-    "note": "Oct 23 · at East Central",
+    "note": "Oct 23 \u00b7 at East Central",
     "title": "McAlester 54, East Central 14"
    },
    {
     "date": "2026-10-15",
-    "note": "Oct 15 · in McAlester",
+    "note": "Oct 15 \u00b7 in McAlester",
     "title": "McAlester 50, Will Rogers 0"
    },
    {
     "date": "2026-11-06",
-    "note": "Week 10 · Wagoner reaches the playoffs at 5-5",
+    "note": "Week 10 \u00b7 Wagoner reaches the playoffs at 5-5",
     "title": "Wagoner 23, Cushing 14"
    }
   ],
