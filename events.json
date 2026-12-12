@@ -6862,5 +6862,55 @@
   "kids": true,
   "description": "Spidey-Claus photo ops at Kim's Flowers, hosted with K'Z Playz & Takeawayz. Bring the kids, strike a superhero pose, and grab a one-of-a-kind Christmas photo.",
   "source": "https://myemail.constantcontact.com/Your-Weekly-Dose-of-Poteau-Holiday-Cheer---.html?soid=1110033264453&aid=94vbTdJD2_k"
+ },
+ {
+  "id": "e692",
+  "date": "2026-12-13",
+  "title": "Men's Breakfast with The Forge Men's Ministry",
+  "category": "community",
+  "area": "mcalester",
+  "time": "8:00 AM",
+  "venue": "First Assembly of God",
+  "address": "1800 Hardy Springs Rd, McAlester, OK 74501",
+  "description": "Breakfast and fellowship with The Forge Men's Ministry on Sunday morning.",
+  "source": "https://www.themcalesterminute.com/p/the-reindeer-got-the-week-off"
+ },
+ {
+  "id": "e693",
+  "date": "2026-12-17",
+  "title": "District 11 Business Meet & Greet",
+  "category": "community",
+  "area": "mcalester",
+  "time": "10:00 AM",
+  "venue": "McAlester Public Library",
+  "address": "401 N 2nd St, McAlester, OK 74501",
+  "description": "Choctaw Nation Business Advisor for District 11 David Smith hosts a morning of networking with community leaders and business owners. Open to the public, bring your business cards.",
+  "source": "https://www.facebook.com/events/1903074397366946/"
+ },
+ {
+  "id": "e694",
+  "date": "2026-12-12",
+  "title": "Hugo Farmers Market Winter Event",
+  "category": "markets",
+  "area": "hugo-antlers",
+  "time": "10:00 AM-2:00 PM",
+  "venue": "Hugo Farmers Market",
+  "address": "1509 E Kirk St, Hugo, OK 74743",
+  "description": "The Hugo Farmers Market winter event with homemade items for gifts and family gatherings, plus information on community programs.",
+  "source": "https://www.facebook.com/events/1772877603802169/",
+  "xmas": "market",
+  "kids": true
+ },
+ {
+  "id": "e695",
+  "date": "2027-01-11",
+  "title": "ACOTAR 7 Midnight Release at The TBR Bookstore",
+  "category": "community",
+  "area": "idabel-broken-bow",
+  "time": "11:30 PM",
+  "venue": "The TBR Bookstore",
+  "address": "104 N Main St, Broken Bow, OK 74728",
+  "description": "Pick up preorders of A Court of Forgotten Melody and shop ACOTAR-inspired merch ahead of the midnight January 12 release. Preorders available in store and online through December 20.",
+  "source": "https://www.facebook.com/events/1817880172792645/"
  }
 ]
