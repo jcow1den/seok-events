@@ -6961,5 +6961,83 @@
   "description": "Free intro to the trails. Loaner bikes for all sizes, helmets and water bottles provided, plus runners and walkers to show you around. No experience needed.",
   "source": "https://www.facebook.com/events/2307194073485201/",
   "free": true
+ },
+ {
+  "id": "e700",
+  "date": "2026-12-29",
+  "title": "Wingstop Ribbon Cutting",
+  "category": "community",
+  "area": "mcalester",
+  "time": "12:00 PM",
+  "venue": "Wingstop",
+  "address": "1210 Tanglewood Dr, McAlester, OK 74501",
+  "description": "New Wingstop location ribbon cutting with the McAlester Area Chamber of Commerce.",
+  "source": "https://mcalester.org/events/wingstop-ribbon-cutting/"
+ },
+ {
+  "id": "e701",
+  "date": "2026-12-16",
+  "title": "McIntosh County Courthouse Centennial",
+  "category": "community",
+  "area": "eufaula",
+  "time": "10:00 AM",
+  "venue": "McIntosh County Courthouse",
+  "address": "110 N First St, Eufaula, OK 74432",
+  "description": "100th anniversary ceremony, Masonic cornerstone ceremony, light refreshments, tours of new west wing and renovated 1926 building. Free, open to public.",
+  "free": true,
+  "source": "https://lakehouseeufaula.com/lake-updates"
+ },
+ {
+  "id": "e702",
+  "date": "2026-12-17",
+  "title": "Cocoa and Reindeer",
+  "category": "festivals",
+  "area": "eufaula",
+  "time": "6:00 PM-8:00 PM",
+  "venue": "Posey Park",
+  "address": "Border St and N 3rd St, Eufaula, OK 74432",
+  "description": "Live reindeer, Santa, hayrides, hot cocoa by fire pits; 7 PM Shop Till You Drop drawing, seven prizes totaling $4,500.",
+  "xmas": "santa",
+  "kids": true,
+  "source": "https://lakehouseeufaula.com/lake-updates"
+ },
+ {
+  "id": "e703",
+  "date": "2026-12-18",
+  "title": "Santa at the Bank of Eufaula",
+  "category": "community",
+  "area": "eufaula",
+  "time": "10:00 AM-3:00 PM",
+  "venue": "Bank of Eufaula",
+  "address": "102 N Main St, Eufaula, OK 74432",
+  "description": "Visit with Santa and take pictures.",
+  "xmas": "santa",
+  "kids": true,
+  "source": "https://lakehouseeufaula.com/lake-updates"
+ },
+ {
+  "id": "e704",
+  "date": "2026-12-18",
+  "title": "Cowboy Poetry with Jay Snider",
+  "category": "shows",
+  "area": "eufaula",
+  "time": "1:00 PM",
+  "venue": "Eufaula Memorial Library (Follansbee Room)",
+  "address": "301 S First St, Eufaula, OK 74432",
+  "description": "Free hour of cowboy poetry with Oklahoma Poet Laureate Jay Snider, selections from Of Horses and Men.",
+  "free": true,
+  "source": "https://lakehouseeufaula.com/lake-updates"
+ },
+ {
+  "id": "e705",
+  "date": "2026-12-15",
+  "title": "Choctaw Landing Table Games Training Job Fair",
+  "category": "community",
+  "area": "idabel-broken-bow",
+  "time": "12:00 PM",
+  "venue": "Choctaw Landing Casino & Resort",
+  "address": "272 N State Highway 259A, Broken Bow, OK 74728",
+  "description": "On-call table games dealer training/job fair, flexible night and weekend work.",
+  "source": "https://www.facebook.com/events/1049662801460615/"
  }
 ]
