@@ -7039,5 +7039,59 @@
   "address": "272 N State Highway 259A, Broken Bow, OK 74728",
   "description": "On-call table games dealer training/job fair, flexible night and weekend work.",
   "source": "https://www.facebook.com/events/1049662801460615/"
+ },
+ {
+  "id": "e706",
+  "date": "2026-12-16",
+  "title": "Singo and Carter Combs Live",
+  "category": "music",
+  "area": "mcalester",
+  "time": "6:00 PM-9:00 PM",
+  "venue": "BierKraft",
+  "address": "925 E Washington Ave, McAlester, OK 74501",
+  "description": "Singo music bingo followed by a live set from Carter Douglas Combs, indie rock and acoustic songs. No cover.",
+  "free": true,
+  "source": "https://www.facebook.com/events/1501998918540340/"
+ },
+ {
+  "id": "e707",
+  "date": "2026-12-15",
+  "title": "Mission Lab: Lunar Supply Drop",
+  "category": "community",
+  "area": "mcalester",
+  "time": "5:30 PM-6:30 PM",
+  "venue": "McAlester Public Library",
+  "address": "401 N 2nd St, McAlester, OK 74501",
+  "description": "NASA inspired engineering challenge for tweens and teens at the library.",
+  "kids": true,
+  "source": "https://www.themcalesterminute.com/p/mcalester-s-week-dec-14-20"
+ },
+ {
+  "id": "e708",
+  "date": "2026-12-19",
+  "title": "Blessings Under the Bridge",
+  "category": "community",
+  "area": "mcalester",
+  "time": "1:00 PM-4:00 PM",
+  "venue": "Under the bridge across from the Farmers Market",
+  "address": "11 N Main St, McAlester, OK 74501",
+  "description": "Free food, clothing, coats, blankets, haircuts, beard trims, hygiene bags, and dog food for neighbors who need them.",
+  "free": true,
+  "source": "https://www.themcalesterminute.com/p/mcalester-s-week-dec-14-20"
+ },
+ {
+  "id": "e709",
+  "date": "2026-12-19",
+  "title": "Selfies with Santa at Buff It Auto Wash",
+  "category": "community",
+  "area": "mcalester",
+  "time": "5:00 PM-7:30 PM",
+  "venue": "Buff It Auto Wash",
+  "address": "1408 E Wade Watts Ave, McAlester, OK 74501",
+  "description": "Free photos with Santa and Mrs. Claus, plus cookies and an igloo.",
+  "xmas": "santa",
+  "kids": true,
+  "free": true,
+  "source": "https://www.themcalesterminute.com/p/mcalester-s-week-dec-14-20"
  }
 ]
