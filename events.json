@@ -7093,5 +7093,48 @@
   "kids": true,
   "free": true,
   "source": "https://www.themcalesterminute.com/p/mcalester-s-week-dec-14-20"
+ },
+ {
+  "id": "e710",
+  "date": "2026-12-26",
+  "title": "Crystal Lake Ranch Christmas Market",
+  "category": "markets",
+  "area": "idabel-broken-bow",
+  "time": "11:00 AM-8:00 PM",
+  "venue": "Crystal Lake Ranch",
+  "address": "5148 N US Highway 259, Broken Bow, OK 74728",
+  "description": "Open-air Christmas market at the front of Crystal Lake Ranch on Highway 259 between Broken Bow and Hochatown, with local vendors, food trucks, hot chocolate, hayrides and farm animals. Free admission. Also runs Dec 27 and Jan 2-3.",
+  "free": true,
+  "kids": true,
+  "xmas": "market",
+  "source": "https://crystallakeranchresort.com/christmas-market/"
+ },
+ {
+  "id": "e711",
+  "date": "2027-01-02",
+  "title": "Crystal Lake Ranch Christmas Market",
+  "category": "markets",
+  "area": "idabel-broken-bow",
+  "time": "11:00 AM-8:00 PM",
+  "venue": "Crystal Lake Ranch",
+  "address": "5148 N US Highway 259, Broken Bow, OK 74728",
+  "description": "Second weekend of the open-air Christmas market at Crystal Lake Ranch on Highway 259 between Broken Bow and Hochatown, with local vendors, food trucks, hot chocolate, hayrides and farm animals. Free admission. Also runs Jan 3.",
+  "free": true,
+  "kids": true,
+  "xmas": "market",
+  "source": "https://crystallakeranchresort.com/christmas-market/"
+ },
+ {
+  "id": "e712",
+  "date": "2026-12-19",
+  "title": "A Down Home Christmas",
+  "category": "shows",
+  "area": "mcalester",
+  "time": "10:00 PM",
+  "venue": "Midnight Riders Bar",
+  "address": "2805 N Main St, McAlester, OK 74501",
+  "description": "A Christmas drag show hosted by Mr. P. 21 and up, $7 cover.",
+  "xmas": "more",
+  "source": "https://www.themcalesterminute.com/p/mcalester-s-week-dec-14-20"
  }
 ]
