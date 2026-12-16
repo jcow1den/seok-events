@@ -7162,5 +7162,19 @@
   "description": "Christmas trivia night from McAlester Tourism and Spaceship Earth Coffee Co.: classic Christmas movies, holiday music, festive traditions and Christmas folklore.",
   "xmas": "more",
   "source": "https://www.facebook.com/events/2177860349785299/"
+ },
+ {
+  "id": "e715",
+  "date": "2026-12-19",
+  "title": "Olde Town Pet Parade",
+  "category": "festivals",
+  "area": "mcalester",
+  "time": "3:30 PM",
+  "venue": "Main Street Junction stage area",
+  "address": "2645 N Main St, McAlester, OK 74501",
+  "description": "McWinter Wonderland Pet Parade in Olde Town at the stage area. Sign-up starts at 3:00 PM, line-up at 3:15 PM, parade at 3:30 PM. Trophies for 1st, 2nd and 3rd place.",
+  "xmas": "more",
+  "kids": true,
+  "source": "https://www.facebook.com/events/1525544279435051/"
  }
 ]
