@@ -7201,5 +7201,57 @@
   "address": "1423 SE Washington St, Idabel, OK 74745",
   "description": "Choctaw Nation Business Advisors Ashlen Hicks (District 1) and Amy Ward (District 2) host a morning of networking at the Chahtapreneur Business Center in Idabel. Open to the public, bring your business cards.",
   "source": "https://www.facebook.com/events/1167048172568394/"
+ },
+ {
+  "id": "e718",
+  "date": "2026-12-19",
+  "title": "Sharpe's in Ada Christmas Goodie Bag Giveaway",
+  "category": "community",
+  "area": "ada-holdenville",
+  "time": "9:00 AM",
+  "venue": "Sharpe's of Ada",
+  "address": "131 W Main St, Ada, OK 74820",
+  "description": "Sharpe's of Ada gives away free Christmas goodie bags to the first 100 customers, with apparel, hats, and surprises inside. Two bags hold golden tickets, one for a free pair of Twisted X boots and one for free kids Smoky Mountain boots. While supplies last.",
+  "free": true,
+  "xmas": "more",
+  "source": "https://www.facebook.com/events/1506768618034585/"
+ },
+ {
+  "id": "e719",
+  "date": "2026-12-25",
+  "title": "Christmas Morning Service",
+  "category": "community",
+  "area": "mcalester",
+  "time": "10:00 AM",
+  "venue": "All Saints Episcopal Church",
+  "address": "325 E Washington Ave, McAlester, OK 74501",
+  "description": "Christmas morning service at All Saints Episcopal Church. All are welcome.",
+  "source": "https://www.facebook.com/events/1829297558985306/"
+ },
+ {
+  "id": "e720",
+  "date": "2027-01-02",
+  "title": "Bigfoot Winter Costume Bash",
+  "category": "community",
+  "area": "wilburton",
+  "time": "2:00 PM",
+  "venue": "Bigfoot Enigma Research Center and Museum",
+  "address": "205 Lawson Blvd, Clayton, OK 74536",
+  "description": "A family Bigfoot winter costume bash at the Bigfoot Enigma Research Center and Museum in Clayton.",
+  "kids": true,
+  "source": "https://www.facebook.com/events/1567783925379001/"
+ },
+ {
+  "id": "e721",
+  "date": "2027-01-16",
+  "title": "Trail Fun 101: Intro to McAlester Urban Trails",
+  "category": "sports",
+  "area": "mcalester",
+  "time": "10:00 AM",
+  "venue": "McAlester Urban Trails",
+  "address": "1500 N Strong Blvd, McAlester, OK 74501",
+  "description": "A free intro to the McAlester Urban Trails. Loaner bikes for all sizes including kids, helmets, water bottles, and goodies provided. Runners and walkers welcome, no experience needed.",
+  "free": true,
+  "source": "https://www.facebook.com/events/2377384043073914/"
  }
 ]
