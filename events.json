@@ -7253,5 +7253,100 @@
   "description": "A free intro to the McAlester Urban Trails. Loaner bikes for all sizes including kids, helmets, water bottles, and goodies provided. Runners and walkers welcome, no experience needed.",
   "free": true,
   "source": "https://www.facebook.com/events/2377384043073914/"
+ },
+ {
+  "id": "e723",
+  "date": "2026-12-19",
+  "title": "Winter Solstice Celebration at Crystal Cactus",
+  "category": "community",
+  "area": "eufaula",
+  "time": "10:00 AM-6:00 PM",
+  "venue": "Crystal Cactus",
+  "address": "133 S Main St, Eufaula, OK 74432",
+  "description": "All-day Winter Solstice celebration with a special sound bath, a make-your-own winter sun spell jar workshop, mystery bags, raffles and giveaways.",
+  "indoor": true,
+  "source": "https://www.facebook.com/events/1866544941009145/"
+ },
+ {
+  "id": "e724",
+  "date": "2026-12-19",
+  "title": "Uncle Jimmy's Christmas Extravaganza",
+  "category": "community",
+  "area": "eufaula",
+  "time": "6:00 PM",
+  "venue": "Uncle Jimmy's",
+  "address": "114079 Old Hwy 69, Eufaula, OK 74432",
+  "description": "Christmas party with an ugly Christmas sweater contest and photos with Santa Claus and the Grinch. Bring the kids and the family.",
+  "xmas": "more",
+  "source": "https://www.facebook.com/events/1468387822143874/"
+ },
+ {
+  "id": "e725",
+  "date": "2026-12-31",
+  "title": "New Year's Eve Masquerade Ball at Uncle Jimmy's",
+  "category": "music",
+  "area": "eufaula",
+  "time": "5:00 PM, RCB Band 8:00 PM-midnight",
+  "venue": "Uncle Jimmy's",
+  "address": "114079 Old Hwy 69, Eufaula, OK 74432",
+  "description": "New Year's Eve masquerade ball with the RCB Band playing live from 8 PM to midnight. Dress up in a gown, suit or masquerade mask and ring in 2027 on the dance floor.",
+  "source": "https://www.facebook.com/events/2301070207129265/"
+ },
+ {
+  "id": "e726",
+  "date": "2027-01-01",
+  "title": "First Day Hike at Robbers Cave State Park",
+  "category": "community",
+  "area": "wilburton",
+  "time": "10:00 AM and 2:00 PM",
+  "venue": "Robbers Cave State Park Lodge",
+  "address": "2084 NW 146th Rd, Wilburton, OK 74578",
+  "description": "Guided First Day Hikes to start 2027 outside. The 10 AM hike meets at the lodge for the 2-mile Coon Ridge Trail, easy to moderate. Dress warm, bring water and a camera. Leashed dogs welcome, commemorative tokens while supplies last.",
+  "free": true,
+  "source": "https://www.facebook.com/events/1123218917424474/"
+ },
+ {
+  "id": "e727",
+  "date": "2027-01-09",
+  "title": "Legacy Live: Boone Mendenhall and War Horse",
+  "category": "music",
+  "area": "eufaula",
+  "time": "6:00 PM",
+  "venue": "Legacy On Main Street",
+  "address": "224 N Main St, Eufaula, OK 74432",
+  "description": "Oklahoma Nights at Legacy On Main Street with Boone Mendenhall and War Horse, blending country, Red Dirt, classic rock and Southern rock.",
+  "indoor": true,
+  "source": "https://www.facebook.com/events/2869680813413032/"
+ },
+ {
+  "id": "e728",
+  "date": "2027-01-16",
+  "title": "Legacy Live: British Invasion Tribute",
+  "category": "music",
+  "area": "eufaula",
+  "time": "Doors 5:30 PM",
+  "venue": "Legacy On Main Street",
+  "address": "224 N Main St, Eufaula, OK 74432",
+  "description": "British Invasion tribute recreating hits of the Rolling Stones, the Beatles, Elton John, Queen and Dusty Springfield with a live band. Dinner and show $75, show only $39.95, at LegacyOnMainStreet.com.",
+  "offers": {
+   "low": 39.95,
+   "high": 75
+  },
+  "indoor": true,
+  "source": "https://www.facebook.com/events/1542422104384125/"
+ },
+ {
+  "id": "e722",
+  "date": "2026-12-25",
+  "title": "McAlester Community Christmas Dinner",
+  "category": "community",
+  "area": "mcalester",
+  "time": "Delivered before 1:00 PM",
+  "venue": "Delivered to homes in McAlester and Krebs",
+  "address": "Delivered to homes, McAlester, OK 74501",
+  "description": "Volunteers cook and deliver a free Christmas dinner to homes inside McAlester and Krebs city limits, with no age or income guidelines. Up to 10 servings per household, ham with mashed potatoes, dressing, corn, rolls and dessert. Sign up by 5:00 PM Christmas Eve at mcalesterchristmas.com.",
+  "free": true,
+  "xmas": "more",
+  "source": "https://mcalesterchristmas.com"
  }
 ]
