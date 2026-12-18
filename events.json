@@ -7348,5 +7348,44 @@
   "free": true,
   "xmas": "more",
   "source": "https://mcalesterchristmas.com"
+ },
+ {
+  "id": "e729",
+  "date": "2026-12-18",
+  "title": "Santa at Reba's Place",
+  "category": "community",
+  "area": "atoka",
+  "time": "4:00 PM-8:00 PM",
+  "venue": "Reba's Place",
+  "address": "301 E Court St, Atoka, OK 74525",
+  "description": "Santa stops at Reba's Place Friday afternoon for family photos. Bring the kids and their wish letters, and grab a bite while you wait.",
+  "kids": true,
+  "xmas": "santa",
+  "source": "https://www.facebook.com/events/1472633828314991/"
+ },
+ {
+  "id": "e730",
+  "date": "2026-12-20",
+  "title": "Sharpe's Antlers Holiday Giveaway",
+  "category": "community",
+  "area": "hugo-antlers",
+  "time": "2:00 PM registration, 3:00 PM drawing",
+  "venue": "Sharpe's Department Store",
+  "address": "809 E Main St, Antlers, OK 74523",
+  "description": "Live in-store drawing for a $200 gift card and more. Registration runs 2:00 to 2:55 PM and you must be present at the 3:00 PM drawing to win.",
+  "source": "https://www.facebook.com/events/1906693314012663/"
+ },
+ {
+  "id": "e731",
+  "date": "2027-01-12",
+  "title": "Expressions of Youth 2027 submissions open",
+  "category": "arts",
+  "area": "idabel-broken-bow",
+  "time": "10:00 AM-5:00 PM",
+  "venue": "Museum of the Red River",
+  "address": "812 E Lincoln Rd, Idabel, OK 74745",
+  "description": "Young artists ages 11 through high school senior can submit work for Expressions of Youth 2027 from January 12 to January 24, with prizes up to $250 for best of show. Drop off during museum hours.",
+  "kids": true,
+  "source": "https://museumoftheredriver.org/expressions-of-youth-2027/"
  }
 ]
