@@ -7622,5 +7622,21 @@
   "source": "https://www.facebook.com/events/2278809453046904/",
   "kids": true,
   "xmas": "more"
+ },
+ {
+  "id": "e750",
+  "date": "2026-12-22",
+  "title": "Youth Emergency Shelter Toy Giveaway",
+  "category": "community",
+  "area": "mcalester",
+  "time": "10:00 AM-2:00 PM",
+  "venue": "Youth Emergency Shelter Community Room",
+  "address": "904 N 9th St, McAlester, OK 74501",
+  "description": "Annual free toy giveaway. Parents can pick out two toys per child in the household, from birth to 18 years old. Last year the event helped bring toys and other essentials to over 150 children.",
+  "free": true,
+  "kids": true,
+  "indoor": true,
+  "xmas": "more",
+  "source": "https://www.mcalesternews.com/news/youth-emergency-shelter-hosts-annual-toy-drive-giveaway/article_7c2a8560-bdb7-496c-8cf5-787ec43fa543.html"
  }
 ]
