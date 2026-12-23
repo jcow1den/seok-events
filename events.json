@@ -7778,5 +7778,53 @@
   "description": "One-day year-end sale at Tannehill Furniture & Mattress with closeouts, one-of-a-kind pieces, and odds and ends. Come early for the best selection.",
   "indoor": true,
   "source": "https://www.facebook.com/events/1566239328656760/"
+ },
+ {
+  "id": "e763",
+  "date": "2026-12-26",
+  "title": "Winter Day Hike at Beavers Bend State Park",
+  "category": "community",
+  "area": "idabel-broken-bow",
+  "time": "9:00 AM-3:00 PM",
+  "venue": "Beavers Bend State Park",
+  "address": "4350 S Hwy 259A, Broken Bow, OK 74728",
+  "description": "Post-Christmas guided winter hike, 8.6 miles and moderate, meeting at the Nature Center. Wooded trails, towering pines, and the Mountain Fork River.",
+  "source": "https://www.facebook.com/events/1733969758326881/"
+ },
+ {
+  "id": "e764",
+  "date": "2026-12-24",
+  "title": "Christmas Eve at H2O Church",
+  "category": "community",
+  "area": "ada-holdenville",
+  "time": "4:30 PM",
+  "venue": "H2O Church",
+  "address": "16615 County Road 1560, Ada, OK 74820",
+  "description": "Christmas Eve service at H2O Church in Ada. Come as you are and bring the family.",
+  "source": "https://www.facebook.com/events/2527001567709972/"
+ },
+ {
+  "id": "e765",
+  "date": "2026-12-26",
+  "title": "Running Club at Spaceship Earth",
+  "category": "community",
+  "area": "mcalester",
+  "time": "8:00 AM",
+  "venue": "Spaceship Earth Coffee Co.",
+  "address": "345 E Choctaw Ave, McAlester, OK 74501",
+  "description": "Saturday morning Running Club meeting at Spaceship Earth Coffee Co. in downtown McAlester.",
+  "source": "https://therailwaydistrict.com/events/story-time-14/"
+ },
+ {
+  "id": "e766",
+  "date": "2026-12-26",
+  "title": "Karaoke Night at Spaceship Earth",
+  "category": "music",
+  "area": "mcalester",
+  "time": "8:00 PM",
+  "venue": "Spaceship Earth Coffee Co.",
+  "address": "345 E Choctaw Ave, McAlester, OK 74501",
+  "description": "Saturday night karaoke at Spaceship Earth Coffee Co. in downtown McAlester.",
+  "source": "https://therailwaydistrict.com/events/story-time-14/"
  }
 ]
