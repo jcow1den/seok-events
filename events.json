@@ -7750,5 +7750,33 @@
   "address": "105 Reynolds Avenue, Poteau, OK 74953",
   "description": "All-ages Extreme Dwarfanators Wrestling show at 633 Recovery in Poteau. Tickets through the 633 Recovery Facebook page.",
   "source": "https://www.facebook.com/events/2675439362911184/"
+ },
+ {
+  "id": "e761",
+  "date": "2026-12-23",
+  "title": "Story Time at Spaceship Earth",
+  "category": "kids",
+  "area": "mcalester",
+  "time": "10:00 AM",
+  "venue": "Spaceship Earth Coffee Co.",
+  "address": "345 E Choctaw Ave, McAlester, OK 74501",
+  "description": "Free Wednesday morning story time for kids at Spaceship Earth Coffee Co. in downtown McAlester. No ticket needed.",
+  "kids": true,
+  "free": true,
+  "indoor": true,
+  "source": "https://therailwaydistrict.com/events/story-time-14/"
+ },
+ {
+  "id": "e762",
+  "date": "2026-12-31",
+  "title": "New Year's Eve Sale at Tannehill Furniture",
+  "category": "markets",
+  "area": "mcalester",
+  "time": "9:00 AM-3:00 PM",
+  "venue": "Tannehill Furniture & Mattress",
+  "address": "5 S 5th St, McAlester, OK 74501",
+  "description": "One-day year-end sale at Tannehill Furniture & Mattress with closeouts, one-of-a-kind pieces, and odds and ends. Come early for the best selection.",
+  "indoor": true,
+  "source": "https://www.facebook.com/events/1566239328656760/"
  }
 ]
