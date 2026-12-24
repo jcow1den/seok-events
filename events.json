@@ -7826,5 +7826,100 @@
   "address": "345 E Choctaw Ave, McAlester, OK 74501",
   "description": "Saturday night karaoke at Spaceship Earth Coffee Co. in downtown McAlester.",
   "source": "https://therailwaydistrict.com/events/story-time-14/"
+ },
+ {
+  "id": "e767",
+  "date": "2026-12-24",
+  "title": "Christmas Eve Candlelight Service at Wilburton United Methodist",
+  "category": "faith",
+  "area": "wilburton",
+  "time": "2:00 PM and 10:00 PM",
+  "venue": "Wilburton United Methodist Church",
+  "address": "207 E Ada Ave, Wilburton, OK 74578",
+  "description": "Candlelight Christmas Eve service offered at 2:00 PM or 10:00 PM. Everyone is welcome, no fancy clothes needed, Christmas wear or family PJs are fine.",
+  "source": "https://www.facebook.com/events/1045174305280580/"
+ },
+ {
+  "id": "e768",
+  "date": "2026-12-27",
+  "title": "Trail Building Day at McAlester Urban Trails",
+  "category": "community",
+  "area": "mcalester",
+  "time": "10:00 AM",
+  "venue": "McAlester Urban Trails Trailhead",
+  "address": "1500 N Strong Blvd, McAlester, OK 74501",
+  "description": "Help build and maintain the McAlester Urban Trails with the volunteer Southeast Oklahoma Trail Club. Starts 10:00 AM at the trailhead.",
+  "source": "https://ridemcalester.com/events/trail-building-day-december-27-2026/"
+ },
+ {
+  "id": "e769",
+  "date": "2026-12-27",
+  "title": "Evangelist Steven Ostten at Northgate Baptist",
+  "category": "faith",
+  "area": "mcalester",
+  "time": "11:00 AM and 5:30 PM",
+  "venue": "Northgate Baptist Church",
+  "address": "1110 N Hickory St, McAlester, OK 74501",
+  "description": "Evangelist Steven Ostten speaks Sunday, with Sunday school at 10:00 AM and services at 11:00 AM and 5:30 PM."
+ },
+ {
+  "id": "e770",
+  "date": "2026-12-29",
+  "title": "Tuesday Night Trail Club",
+  "category": "community",
+  "area": "mcalester",
+  "time": "6:00-9:00 PM",
+  "venue": "Spaceship Earth Coffee Co.",
+  "address": "345 E Choctaw Ave, McAlester, OK 74501",
+  "description": "Weekly free trail club ride meeting at Spaceship Earth Coffee at 6:00 PM, then hang out at Spaceship Earth after the ride.",
+  "source": "https://www.facebook.com/events/1914162119617088/"
+ },
+ {
+  "id": "e771",
+  "date": "2027-01-01",
+  "title": "New Year's Eve Breakfast Buffet at Choctaw Landing",
+  "category": "holiday",
+  "area": "idabel-broken-bow",
+  "time": "12:00-2:00 AM",
+  "venue": "Tuklo Grill, Choctaw Landing Casino & Resort",
+  "address": "272 N State Highway 259A, Broken Bow, OK 74728",
+  "description": "Late-night New Year buffet at Tuklo Grill from midnight to 2:00 AM, $2.27 per person.",
+  "source": "https://www.facebook.com/events/1489981136443705/"
+ },
+ {
+  "id": "e772",
+  "date": "2027-01-09",
+  "title": "IGNITE 2027 at United by GRIT",
+  "category": "community",
+  "area": "idabel-broken-bow",
+  "time": "10:00 AM",
+  "venue": "United by GRIT",
+  "address": "8843 N US Hwy 259, Broken Bow, OK 74728",
+  "description": "Community kickoff for 2027 built around movement, strength, wellness, fellowship and purpose.",
+  "source": "https://www.facebook.com/events/1697376902127776/"
+ },
+ {
+  "id": "e773",
+  "date": "2027-01-21",
+  "title": "EDW Live in Poteau",
+  "category": "shows",
+  "area": "poteau",
+  "time": "Doors 6:00 PM, show 7:00 PM",
+  "venue": "633 Recovery",
+  "address": "105 Reynolds Ave, Poteau, OK 74953",
+  "description": "All-ages live show at 633 Recovery in Poteau. Doors open at 6:00 PM, show at 7:00 PM.",
+  "source": "https://www.facebook.com/events/2675439362911184/"
+ },
+ {
+  "id": "e774",
+  "date": "2027-01-23",
+  "title": "MFC 39 High Stakes V Fight Night",
+  "category": "sports",
+  "area": "poteau",
+  "time": "7:00-10:00 PM",
+  "venue": "Reynolds Center",
+  "address": "105 Reynolds Ave, Poteau, OK 74953",
+  "description": "Oklahoma fight night returns to the Reynolds Center in Poteau.",
+  "source": "https://www.facebook.com/events/1530725255579848/"
  }
 ]
