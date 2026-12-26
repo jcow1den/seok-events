@@ -7921,5 +7921,81 @@
   "address": "105 Reynolds Ave, Poteau, OK 74953",
   "description": "Oklahoma fight night returns to the Reynolds Center in Poteau.",
   "source": "https://www.facebook.com/events/1530725255579848/"
+ },
+ {
+  "id": "e775",
+  "date": "2026-12-31",
+  "title": "Wiggle Worms: Happy New Year",
+  "category": "community",
+  "area": "mcalester",
+  "time": "10:00-10:30 AM",
+  "venue": "McAlester Public Library",
+  "address": "401 N 2nd St, McAlester, OK 74501",
+  "description": "Toddler storytime with songs, dancing and movement to ring in the new year.",
+  "kids": true,
+  "free": true,
+  "indoor": true,
+  "organizer": "Southeast Oklahoma Library System",
+  "source": "https://www.seolibraries.com/"
+ },
+ {
+  "id": "e776",
+  "date": "2026-12-31",
+  "title": "New Year's Eve Party at The Brickyard",
+  "category": "music",
+  "area": "atoka",
+  "time": "7:00 PM",
+  "venue": "The Brickyard",
+  "address": "165 S Ohio Ave, Atoka, OK 74525",
+  "description": "New Year's Eve party with live music from Hardearned. $5 entry.",
+  "source": "https://www.facebook.com/events/1190377170169931/"
+ },
+ {
+  "id": "e777",
+  "date": "2027-01-01",
+  "title": "New Year's Day Lunch at Tulip & Table",
+  "category": "community",
+  "area": "eufaula",
+  "time": "11:00 AM-2:00 PM",
+  "venue": "Tulip & Table",
+  "address": "306 S Main St, Eufaula, OK 74432",
+  "description": "New Year's Day lunch with black eyed peas and comfort food.",
+  "source": "https://www.facebook.com/events/1816052156296479/"
+ },
+ {
+  "id": "e778",
+  "date": "2027-01-10",
+  "title": "Brunch Like It's 2027 at Tulip & Table",
+  "category": "community",
+  "area": "eufaula",
+  "time": "10:00 AM-2:00 PM",
+  "venue": "Tulip & Table",
+  "address": "306 S Main St, Eufaula, OK 74432",
+  "description": "Sunday brunch at Tulip & Table in downtown Eufaula.",
+  "source": "https://www.facebook.com/events/2201586060733291/"
+ },
+ {
+  "id": "e779",
+  "date": "2027-01-24",
+  "title": "Piano Bar Brunch at Tulip & Table",
+  "category": "music",
+  "area": "eufaula",
+  "time": "10:00 AM-2:00 PM",
+  "venue": "Tulip & Table",
+  "address": "306 S Main St, Eufaula, OK 74432",
+  "description": "Piano bar brunch at Tulip & Table in downtown Eufaula.",
+  "source": "https://www.facebook.com/events/1640553270260917/"
+ },
+ {
+  "id": "e780",
+  "date": "2026-12-26",
+  "title": "Siegemas at Siege",
+  "category": "community",
+  "area": "ada-holdenville",
+  "time": "8:00 PM",
+  "venue": "Siege",
+  "address": "1606 Arlington St, Ada, OK 74820",
+  "description": "Siegemas night with karaoke, trivia, axe throwing and an ugly sweater contest.",
+  "source": "https://www.facebook.com/events/1177794567986598/"
  }
 ]
