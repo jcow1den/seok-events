@@ -8010,5 +8010,46 @@
   "description": "Free after-hours networking with the McAlester Area Chamber of Commerce at BierKraft. No agenda and no presentations, just local business neighbors in one room.",
   "source": "https://mcalester.org/events/chamber-on-tap-jan2027/",
   "free": true
+ },
+ {
+  "id": "e782",
+  "date": "2026-12-29",
+  "title": "Wiggle Worms: Happy New Year",
+  "category": "community",
+  "area": "mcalester",
+  "time": "10:00-10:30 AM",
+  "venue": "McAlester Public Library",
+  "address": "401 N 2nd St, McAlester, OK 74501",
+  "description": "Toddler storytime with a New Year's balloon drop, songs, music and dancing. Repeated Thursday, Dec 31.",
+  "kids": true,
+  "free": true,
+  "indoor": true,
+  "organizer": "Southeast Oklahoma Library System",
+  "source": "https://www.seolibraries.com/"
+ },
+ {
+  "id": "e783",
+  "date": "2026-12-31",
+  "title": "The Longer Table Free Community Meal",
+  "category": "community",
+  "area": "mcalester",
+  "time": "4:00-6:00 PM",
+  "venue": "All Saints Episcopal Church",
+  "address": "325 E Washington Ave, McAlester, OK 74501",
+  "description": "Free hot community meal on New Year's Eve, eat in or take out, no questions asked. The Longer Table serves every Thursday with Humanity918.",
+  "free": true,
+  "source": "https://www.allsaintsmcalester.org/"
+ },
+ {
+  "id": "e784",
+  "date": "2027-01-01",
+  "title": "New Year Buffet at Chop House",
+  "category": "community",
+  "area": "hugo-antlers",
+  "time": "12:00-2:00 AM",
+  "venue": "Chop House",
+  "address": "1516 US-271, Grant, OK 74738",
+  "description": "Late-night New Year buffet at Choctaw Casino and Resort Grant, $2.27 per person.",
+  "source": "https://www.facebook.com/events/1119947984421968/"
  }
 ]
