@@ -8166,5 +8166,46 @@
   "kids": true,
   "indoor": true,
   "source": "https://www.facebook.com/events/1731957395258974/"
+ },
+ {
+  "id": "e794",
+  "date": "2026-12-30",
+  "title": "Story Time at Spaceship Earth",
+  "category": "community",
+  "area": "mcalester",
+  "time": "10:00 AM",
+  "venue": "Spaceship Earth Coffee Co.",
+  "address": "345 E Choctaw Ave, McAlester, OK 74501",
+  "description": "Free story time for kids at Spaceship Earth Coffee Co. on Choctaw Avenue. No ticket needed.",
+  "kids": true,
+  "free": true,
+  "indoor": true,
+  "source": "https://therailwaydistrict.com/events/story-time-15/"
+ },
+ {
+  "id": "e795",
+  "date": "2026-12-30",
+  "title": "Mahjong Open Play at Spaceship Earth",
+  "category": "community",
+  "area": "mcalester",
+  "time": "6:00 PM",
+  "venue": "Spaceship Earth Coffee Co.",
+  "address": "345 E Choctaw Ave, McAlester, OK 74501",
+  "description": "Free mahjong open play at Spaceship Earth Coffee Co. on Choctaw Avenue. No ticket needed.",
+  "free": true,
+  "indoor": true,
+  "source": "https://therailwaydistrict.com/events/mahjong-open-play-12/"
+ },
+ {
+  "id": "e796",
+  "date": "2027-01-09",
+  "title": "Cousins Maine Lobster at HTeaO Ada",
+  "category": "community",
+  "area": "ada-holdenville",
+  "time": "11:00 AM-7:00 PM",
+  "venue": "HTeaO Ada",
+  "address": "200 N Mississippi Ave, Ada, OK 74820",
+  "description": "Cousins Maine Lobster truck at HTeaO in Ada with lobster rolls, lobster tacos and quesadillas, lobster tots, grilled cheese, bisque and whoopie pies. Cashless, preorder in the CML app.",
+  "source": "https://www.facebook.com/events/1525523409642735/"
  }
 ]
