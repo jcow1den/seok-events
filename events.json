@@ -8248,5 +8248,59 @@
   "kids": true,
   "indoor": true,
   "source": "https://www.facebook.com/events/1847575916447820/"
+ },
+ {
+  "id": "e800",
+  "date": "2027-01-05",
+  "title": "Tuesday Night Trail Club",
+  "category": "community",
+  "area": "mcalester",
+  "time": "6:00 PM",
+  "venue": "Spaceship Earth Coffee Co.",
+  "address": "345 E Choctaw Ave, McAlester, OK 74501",
+  "description": "Weekly free trail club ride meeting at Spaceship Earth Coffee at 6:00 PM, then hang out at Spaceship Earth after the ride. All ages and levels welcome.",
+  "free": true,
+  "source": "https://www.facebook.com/events/1914162096283757/"
+ },
+ {
+  "id": "e801",
+  "date": "2027-01-01",
+  "title": "Gold Rush Colorama at Fast Lanes Bowl",
+  "category": "community",
+  "area": "eufaula",
+  "time": "7:00 PM",
+  "venue": "Fast Lanes Bowl",
+  "address": "107 S Paul Carr Dr, Checotah, OK 74426",
+  "description": "Gold Rush Colorama bowling at Fast Lanes Bowl in Checotah, open to everyone.",
+  "source": "https://www.facebook.com/events/1329099176075936/"
+ },
+ {
+  "id": "e802",
+  "date": "2027-01-24",
+  "title": "Piano Bar Brunch at Tulip & Table",
+  "category": "music",
+  "area": "eufaula",
+  "time": "10:00 AM",
+  "venue": "Tulip & Table",
+  "address": "306 S Main St, Eufaula, OK 74432",
+  "description": "Piano bar brunch with live music and songs by request at Tulip & Table in Eufaula.",
+  "source": "https://www.facebook.com/events/1640553270260917/"
+ },
+ {
+  "id": "e803",
+  "date": "2027-01-30",
+  "title": "Marty Stuart at Choctaw Casino Grant",
+  "category": "music",
+  "area": "hugo-antlers",
+  "time": "8:00 PM",
+  "venue": "Stage 271, Choctaw Casino & Resort - Grant",
+  "address": "1516 US-271, Grant, OK 74738",
+  "description": "Country legend Marty Stuart performs live at Choctaw Casino & Resort in Grant.",
+  "performer": [
+   "Marty Stuart"
+  ],
+  "organizer": "Choctaw Casinos & Resorts",
+  "indoor": true,
+  "source": "https://www.facebook.com/events/1889909648636021/"
  }
 ]
